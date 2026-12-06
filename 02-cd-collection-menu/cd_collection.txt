@@ -1,0 +1,10 @@
+Adele;25;March 15, 2021;20
+Taylor Swift;1989;June 20, 2021;18
+Ed Sheeran;Divide;January 10, 2022;16
+Billie Eilish;Happier Than Ever;February 5, 2022;22
+Bruno Mars;Doo-Wops and Hooligans;July 8, 2021;15
+Coldplay;Parachutes;August 11, 2020;17
+Rihanna;Anti;September 14, 2022;21
+Drake;Scorpion;October 1, 2021;19
+The Weeknd;After Hours;November 30, 2022;23
+Shakira;Laundry Service;December 9, 2020;14
